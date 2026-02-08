@@ -1,0 +1,6 @@
+# 5G Smart Ambulance Monitor - Backend Dependencies
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+websockets==12.0
+pydantic==2.6.1
+pydantic-settings==2.1.0
